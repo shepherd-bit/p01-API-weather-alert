@@ -2,7 +2,6 @@ import { useState } from 'react';
 import SearchBar from './components/SearchBar';
 import QuickCityTabs from './components/QuickCityTabs';
 import CurrentWeatherCard from './components/CurrentWeatherCard';
-import ForecastSection from './components/ForecastSection';
 
 export default function App() {
   const [darkMode, setDarkMode] = useState(false);
@@ -41,8 +40,6 @@ export default function App() {
           />
 
           <CurrentWeatherCard city={selectedCity} />
-
-          <ForecastSection />
         </div>
       </div>
     </div>
